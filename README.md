@@ -1,4 +1,3 @@
-## Hi there 👋
 # AIPDMA Digital Marketing Academy
 
 ## Best Digital Marketing Course in Telugu
